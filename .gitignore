@@ -1,0 +1,32 @@
+# ROS 2 generated files
+build/
+install/
+log/
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+
+# Model weights and datasets
+*.pt
+!ros2_ws/src/nidar_vision/yolo11n.pt
+*.onnx
+*.engine
+*.zip
+datasets/
+runs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

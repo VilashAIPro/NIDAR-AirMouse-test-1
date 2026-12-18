@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>nidar_gcs_bridge</name>
+  <version>0.1.0</version>
+  <description>ROS 2 telemetry bridge for the NIDAR Ground Control Station</description>
+  <maintainer email="vilashkumarreddy799@gmail.com">vilash</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2_ros</depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

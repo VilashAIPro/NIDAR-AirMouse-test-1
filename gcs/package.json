@@ -1,0 +1,14 @@
+{
+  "name": "nidar-airmouse-gcs",
+  "version": "1.0.0",
+  "description": "NIDAR 2026-27 Mission 2: AIRMOUSE Ground Control Station Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "bridge": "node ros_bridge.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
